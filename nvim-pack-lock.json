@@ -16,6 +16,10 @@
       "rev": "91b7e58b6ffc6ddad5acb7a7c1df21257724449e",
       "src": "https://github.com/MagicDuck/grug-far.nvim"
     },
+    "intellij-server.nvim": {
+      "rev": "82b3ad6bb766c27094e3aa626dfe6b3b26909e33",
+      "src": "https://github.com/AlexandrosAlexiou/intellij-server.nvim"
+    },
     "mason.nvim": {
       "rev": "2a6940af80375532e5e9e7c1f2fc6319a1b7a69d",
       "src": "https://github.com/mason-org/mason.nvim"

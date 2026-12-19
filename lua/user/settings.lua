@@ -1,4 +1,5 @@
 local M = {}
+local utils = require("utils")
 
 M.exclude_filetypes = {
     "qf",
@@ -26,5 +27,7 @@ M.exclude_buftypes = {
     "terminal",
     "nofile"
 }
+
+M.enable_java = utils.has("java", "javac")
 
 return M

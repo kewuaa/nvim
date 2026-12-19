@@ -1,6 +1,7 @@
 local M = {}
 local utils = require("utils")
 local keymap = require("user.keymaps")
+local settings = require("user.settings")
 local github = "https://github.com/"
 local codeberg = "https://codeberg.org/"
 
@@ -156,6 +157,11 @@ local specs = {
     { src = github.."nvim-mini/mini.notify" },
     { src = github.."kewuaa/nvim-tabline", data = { skip_load = true } },
 }
+if settings.enable_java then
+    vim.list_extend(specs, {
+        { src = github.."AlexandrosAlexiou/intellij-server.nvim", data = { skip_load = true } }
+    })
+end
 
 M.init = function()
     setup_filetype()
